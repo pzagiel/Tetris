@@ -6,6 +6,7 @@ struct PhoneLayout: View {
     @ObservedObject var game: TetrisGame
     @FocusState private var focused: Bool
     @State private var dragSteps = 0
+    @State private var showsSettings = false
 
     private let headerHeight: CGFloat = 64
     private let controlsHeight: CGFloat = 138
@@ -36,6 +37,16 @@ struct PhoneLayout: View {
         }
         .background(Color(white: 0.09).ignoresSafeArea())
         .gameKeyboard(game, focus: $focused)
+        .sheet(isPresented: $showsSettings) {
+            NavigationStack {
+                SoundSettingsView()
+                    .toolbar {
+                        ToolbarItem(placement: .confirmationAction) {
+                            Button("OK") { showsSettings = false }
+                        }
+                    }
+            }
+        }
     }
 
     // MARK: En-tête
@@ -54,6 +65,15 @@ struct PhoneLayout: View {
                     .font(.caption2)
                     .foregroundStyle(.white.opacity(0.7))
             }
+            Button {
+                showsSettings = true
+            } label: {
+                Image(systemName: "gearshape.fill")
+                    .font(.title3)
+                    .foregroundStyle(.white.opacity(0.8))
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel("Réglages")
         }
     }
 

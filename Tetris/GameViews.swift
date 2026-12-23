@@ -125,6 +125,7 @@ struct PiecePreview: View {
 
 // MARK: - Clavier (Mac, iPad, clavier externe)
 
+@MainActor
 func handleKey(_ press: KeyPress, game: TetrisGame) -> KeyPress.Result {
     switch press.key {
     case .leftArrow:  game.moveLeft(); return .handled
@@ -153,6 +154,7 @@ func handleKey(_ press: KeyPress, game: TetrisGame) -> KeyPress.Result {
 }
 
 extension View {
+    @MainActor
     func gameKeyboard(_ game: TetrisGame, focus: FocusState<Bool>.Binding) -> some View {
         self
             .focusable()

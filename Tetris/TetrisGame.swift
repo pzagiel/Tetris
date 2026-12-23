@@ -68,6 +68,7 @@ enum GameState {
     case ready, playing, paused, gameOver
 }
 
+@MainActor
 final class TetrisGame: ObservableObject {
     static let columns = 10
     static let rows = 20
@@ -123,7 +124,7 @@ final class TetrisGame: ObservableObject {
     private func restartTimer() {
         timer?.invalidate()
         timer = Timer.scheduledTimer(withTimeInterval: interval, repeats: true) { [weak self] _ in
-            self?.tick()
+            Task { @MainActor in self?.tick() }
         }
     }
 
@@ -277,6 +278,7 @@ final class TetrisGame: ObservableObject {
         score += points[min(cleared, 4)] * level
         let oldLevel = level
         lines += cleared
+        LineClearSoundPlayer.shared.play(lines: cleared)
         if level != oldLevel { restartTimer() }
     }
 

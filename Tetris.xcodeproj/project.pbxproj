@@ -12,6 +12,12 @@
 		000000000000000000000108 /* GameViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000103 /* GameViews.swift */; };
 		000000000000000000000109 /* PhoneLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000104 /* PhoneLayout.swift */; };
 		00000000000000000000010A /* TetrisGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000105 /* TetrisGame.swift */; };
+		000000000000000000000120 /* SoundSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000011F /* SoundSettings.swift */; };
+		000000000000000000000126 /* line-clear-1.wav in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000121 /* line-clear-1.wav */; };
+		000000000000000000000127 /* line-clear-2.wav in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000122 /* line-clear-2.wav */; };
+		000000000000000000000128 /* line-clear-3.wav in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000123 /* line-clear-3.wav */; };
+		000000000000000000000129 /* line-clear-4.wav in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000124 /* line-clear-4.wav */; };
+		00000000000000000000012A /* Retro-SFX-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000125 /* Retro-SFX-LICENSE.txt */; };
 		00000000000000000000010D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010B /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
@@ -23,6 +29,12 @@
 		000000000000000000000105 /* TetrisGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TetrisGame.swift; sourceTree = "<group>"; };
 		00000000000000000000010B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		00000000000000000000010C /* Tetris.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Tetris.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		00000000000000000000011F /* SoundSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundSettings.swift; sourceTree = "<group>"; };
+		000000000000000000000121 /* line-clear-1.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "line-clear-1.wav"; sourceTree = "<group>"; };
+		000000000000000000000122 /* line-clear-2.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "line-clear-2.wav"; sourceTree = "<group>"; };
+		000000000000000000000123 /* line-clear-3.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "line-clear-3.wav"; sourceTree = "<group>"; };
+		000000000000000000000124 /* line-clear-4.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "line-clear-4.wav"; sourceTree = "<group>"; };
+		000000000000000000000125 /* Retro-SFX-LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Retro-SFX-LICENSE.txt"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -52,9 +64,23 @@
 				000000000000000000000103 /* GameViews.swift */,
 				000000000000000000000104 /* PhoneLayout.swift */,
 				000000000000000000000105 /* TetrisGame.swift */,
+				00000000000000000000011F /* SoundSettings.swift */,
+				00000000000000000000012B /* Sounds */,
 				00000000000000000000010B /* Assets.xcassets */,
 			);
 			path = Tetris;
+			sourceTree = "<group>";
+		};
+		00000000000000000000012B /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000121 /* line-clear-1.wav */,
+				000000000000000000000122 /* line-clear-2.wav */,
+				000000000000000000000123 /* line-clear-3.wav */,
+				000000000000000000000124 /* line-clear-4.wav */,
+				000000000000000000000125 /* Retro-SFX-LICENSE.txt */,
+			);
+			path = Sounds;
 			sourceTree = "<group>";
 		};
 		000000000000000000000110 /* Products */ = {
@@ -120,6 +146,11 @@
 			buildActionMask = 2147483647;
 			files = (
 				00000000000000000000010D /* Assets.xcassets in Resources */,
+				000000000000000000000126 /* line-clear-1.wav in Resources */,
+				000000000000000000000127 /* line-clear-2.wav in Resources */,
+				000000000000000000000128 /* line-clear-3.wav in Resources */,
+				000000000000000000000129 /* line-clear-4.wav in Resources */,
+				00000000000000000000012A /* Retro-SFX-LICENSE.txt in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -135,6 +166,7 @@
 				000000000000000000000108 /* GameViews.swift in Sources */,
 				000000000000000000000109 /* PhoneLayout.swift in Sources */,
 				00000000000000000000010A /* TetrisGame.swift in Sources */,
+				000000000000000000000120 /* SoundSettings.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

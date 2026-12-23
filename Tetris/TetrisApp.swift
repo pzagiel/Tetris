@@ -3,11 +3,19 @@ import SwiftUI
 @main
 struct TetrisApp: App {
     var body: some Scene {
+        #if os(macOS)
         WindowGroup("Tetris") {
             ContentView()
         }
-        #if os(macOS)
         .windowResizability(.contentSize)
+
+        Settings {
+            SoundSettingsView()
+        }
+        #else
+        WindowGroup("Tetris") {
+            ContentView()
+        }
         #endif
     }
 }
